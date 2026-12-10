@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T05:14:13+00:00",
+  "generated_at": "2026-12-10T06:12:54+00:00",
   "site": {
     "name": "Cascadia Listening Post",
     "url": "https://rain-Brian.github.io/wildlife-detections/",
     "tagline": "Wildlife detection from public hydrophones, underwater video and mountain cameras in Cascadia, including what is unreviewed and where the models were wrong."
   },
   "metrics": {
-    "reports": 167,
+    "reports": 168,
     "featured": 17,
     "reviewed": 6,
-    "usable_hours": 14046.1,
-    "days_covered": 128
+    "usable_hours": 14159.0,
+    "days_covered": 129
   },
   "featured_findings": [
     {
@@ -201,6 +201,33 @@
     }
   ],
   "reports": [
+    {
+      "report_id": "daily-orcasound-hydrophones-2026-12-09",
+      "title": "Orcasound hydrophones, 2026-12-09",
+      "generated_at": "2026-12-10T06:12:53+00:00",
+      "domains": [
+        "hydrophone"
+      ],
+      "coverage": "113 hours usable, 1 day",
+      "period": {
+        "start": "2026-12-09",
+        "end": "2026-12-09",
+        "source": "window"
+      },
+      "review_status": "model candidate",
+      "models": [
+        {
+          "model_name": "orcahello-srkw",
+          "model_version": "OrcaHello",
+          "code_commit": "d8240a73bc97f2430592535f5f9c4ae0af4611fd",
+          "license": "OrcaHello RAIL licence, conservation-oriented use restrictions",
+          "lineage": "orcasound/aifororcas-livesystem @ 55946b5",
+          "caveat": "Binary call-presence detector. It does not identify pod, individual, or call type.",
+          "input_size": null,
+          "det_conf_thres": null
+        }
+      ]
+    },
     {
       "report_id": "daily-orcasound-hydrophones-2026-12-08",
       "title": "Orcasound hydrophones, 2026-12-08",
