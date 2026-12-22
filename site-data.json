@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T06:34:55+00:00",
+  "generated_at": "2026-12-22T10:33:26+00:00",
   "site": {
     "name": "Cascadia Listening Post",
     "url": "https://rain-Brian.github.io/wildlife-detections/",
     "tagline": "Wildlife detection from public hydrophones, underwater video and mountain cameras in Cascadia, including what is unreviewed and where the models were wrong."
   },
   "metrics": {
-    "reports": 196,
+    "reports": 200,
     "featured": 17,
     "reviewed": 6,
-    "usable_hours": 15986.0,
-    "days_covered": 137
+    "usable_hours": 16471.7,
+    "days_covered": 141
   },
   "featured_findings": [
     {
@@ -201,6 +201,114 @@
     }
   ],
   "reports": [
+    {
+      "report_id": "daily-orcasound-hydrophones-2026-12-21",
+      "title": "Orcasound hydrophones, 2026-12-21",
+      "generated_at": "2026-12-22T10:33:25+00:00",
+      "domains": [
+        "hydrophone"
+      ],
+      "coverage": "94 hours usable, 1 day",
+      "period": {
+        "start": "2026-12-21",
+        "end": "2026-12-21",
+        "source": "window"
+      },
+      "review_status": "model candidate",
+      "models": [
+        {
+          "model_name": "orcahello-srkw",
+          "model_version": "OrcaHello",
+          "code_commit": "13c6e4ab8fc90b70dda32b2359795f9f058abd0d",
+          "license": "OrcaHello RAIL licence, conservation-oriented use restrictions",
+          "lineage": "orcasound/aifororcas-livesystem @ 55946b5",
+          "caveat": "Binary call-presence detector. It does not identify pod, individual, or call type.",
+          "input_size": null,
+          "det_conf_thres": null
+        }
+      ]
+    },
+    {
+      "report_id": "daily-orcasound-hydrophones-2026-12-20",
+      "title": "Orcasound hydrophones, 2026-12-20",
+      "generated_at": "2026-12-22T06:16:49+00:00",
+      "domains": [
+        "hydrophone"
+      ],
+      "coverage": "139 hours usable, 1 day",
+      "period": {
+        "start": "2026-12-20",
+        "end": "2026-12-20",
+        "source": "window"
+      },
+      "review_status": "model candidate",
+      "models": [
+        {
+          "model_name": "orcahello-srkw",
+          "model_version": "OrcaHello",
+          "code_commit": "13c6e4ab8fc90b70dda32b2359795f9f058abd0d",
+          "license": "OrcaHello RAIL licence, conservation-oriented use restrictions",
+          "lineage": "orcasound/aifororcas-livesystem @ 55946b5",
+          "caveat": "Binary call-presence detector. It does not identify pod, individual, or call type.",
+          "input_size": null,
+          "det_conf_thres": null
+        }
+      ]
+    },
+    {
+      "report_id": "daily-orcasound-hydrophones-2026-12-19",
+      "title": "Orcasound hydrophones, 2026-12-19",
+      "generated_at": "2026-12-22T03:51:11+00:00",
+      "domains": [
+        "hydrophone"
+      ],
+      "coverage": "130 hours usable, 1 day",
+      "period": {
+        "start": "2026-12-19",
+        "end": "2026-12-19",
+        "source": "window"
+      },
+      "review_status": "model candidate",
+      "models": [
+        {
+          "model_name": "orcahello-srkw",
+          "model_version": "OrcaHello",
+          "code_commit": "13c6e4ab8fc90b70dda32b2359795f9f058abd0d",
+          "license": "OrcaHello RAIL licence, conservation-oriented use restrictions",
+          "lineage": "orcasound/aifororcas-livesystem @ 55946b5",
+          "caveat": "Binary call-presence detector. It does not identify pod, individual, or call type.",
+          "input_size": null,
+          "det_conf_thres": null
+        }
+      ]
+    },
+    {
+      "report_id": "daily-orcasound-hydrophones-2026-12-18",
+      "title": "Orcasound hydrophones, 2026-12-18",
+      "generated_at": "2026-12-22T01:32:44+00:00",
+      "domains": [
+        "hydrophone"
+      ],
+      "coverage": "123 hours usable, 1 day",
+      "period": {
+        "start": "2026-12-18",
+        "end": "2026-12-18",
+        "source": "window"
+      },
+      "review_status": "model candidate",
+      "models": [
+        {
+          "model_name": "orcahello-srkw",
+          "model_version": "OrcaHello",
+          "code_commit": "13c6e4ab8fc90b70dda32b2359795f9f058abd0d",
+          "license": "OrcaHello RAIL licence, conservation-oriented use restrictions",
+          "lineage": "orcasound/aifororcas-livesystem @ 55946b5",
+          "caveat": "Binary call-presence detector. It does not identify pod, individual, or call type.",
+          "input_size": null,
+          "det_conf_thres": null
+        }
+      ]
+    },
     {
       "report_id": "daily-orcasound-hydrophones-2026-12-17",
       "title": "Orcasound hydrophones, 2026-12-17",
